@@ -1,0 +1,11 @@
+{
+  "installCommand": "cd vedicherbssuppliers-main && npm install",
+  "buildCommand": "cd vedicherbssuppliers-main && npm run build",
+  "outputDirectory": "vedicherbssuppliers-main/dist",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
